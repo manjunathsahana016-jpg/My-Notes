@@ -1,1 +1,29 @@
-
+PYTHON AND DATA ANALYTICS
+Day 1: Introduction
+Date:15/12/2026
+Topics Covered: Python Basis Overview,
+                Data Analytics Workflow & Tools
+Part A: Python Basics Overview
+    1. What is Python ?
+      * A high level,user friendly programming language known for simple,readable syntax.
+      * Widely used in data analytics,data science and machine learning.
+    2. Core topics
+      * Variables: Containers used to store data values(eg., 'a=3').
+      * Data Structures: List,Tuple,Set,Dictionary.
+    3. Input & Output(I/O) Functions
+      * Input Function('input()'): Takes input from the user.
+      * Output Function('print()'): Displays text or variables values on the screen.
+    4. Variable naming rules
+      * Can only contain alphanumeric characters and underscores.
+      * Can't start with a number.
+      * Must start with a letter.
+      * Can't use python Reserved Keyword.
+      * No spaces allowed in variables names.
+Part B: Data Analytics Overview
+    1. What is Data Analytics ?
+       Data Analytics combines two main components:
+       * Data Analytics: Understanding raw data to find patterns,trends and insights.
+       * Data Visualization: Representing analyzed data visuality using charts and graphs for easy decision-making.
+    2. Core Concepts:
+       * Advantages: Better business decision,identifying trends and solving problems using data.
+       * Core of DA: Collecting,Cleaning,Analyzing and visualizing data effectively.
